@@ -1,3 +1,5 @@
+![Sample_01](img/sample_01.png)
+
 IonEngine is an experimental game engine where I experiment with various techniques (rendering, architecture, ...).
 It is still under development.
 
